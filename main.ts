@@ -10,7 +10,11 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const LIMIT = 140;
 
+// Pass 2: keep the price-insensitive buyer vs forced-seller contrast (own
+// angle, criterion 3), drop filler words, and say the risk as the pick's own
+// weakness (criterion 5). Refresh 17:03 UTC: BTC 43,420, PAXG 3,752.
 const candidates: string[] = [
+  "Gold: central banks buy ~1,000t a year at any price; BTC's buyers just sold 28% in 3 days. My risk: Fed cuts lift BTC faster.",
   "Gold: central banks buy ~1,000t a year whatever the price, while BTC just fell 28% in 3 days; risk is Fed cuts reviving BTC first.",
   "Gold, because a store of value shouldn't lose 28% in three days.",
   "Bitcoin: after a 28% flush, fixed issuance meets fresh ETF demand; risk is outflows continuing.",
