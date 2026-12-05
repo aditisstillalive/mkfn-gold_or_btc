@@ -13,7 +13,11 @@ const LIMIT = 140;
 // Pass 2: keep the price-insensitive buyer vs forced-seller contrast (own
 // angle, criterion 3), drop filler words, and say the risk as the pick's own
 // weakness (criterion 5). Refresh 17:03 UTC: BTC 43,420, PAXG 3,752.
+// Pass 3 (review): state the drop as a verified figure. Binance BTC/USDT
+// daily close Dec 2 = 58,935; CoinGecko spot 2026-12-05 18:25 UTC = 44,081
+// -> -25.2%, so "fell 25% in 3 days". PAXG 3,749 (+0.5% 24h).
 const candidates: string[] = [
+  "Gold: central banks buy ~1,000t a year at any price, while BTC just fell 25% in 3 days. My risk: Fed cuts lift BTC faster.",
   "Gold: central banks buy ~1,000t a year at any price; BTC's buyers just sold 28% in 3 days. My risk: Fed cuts lift BTC faster.",
   "Gold: central banks buy ~1,000t a year whatever the price, while BTC just fell 28% in 3 days; risk is Fed cuts reviving BTC first.",
   "Gold, because a store of value shouldn't lose 28% in three days.",
